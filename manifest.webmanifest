@@ -1,0 +1,18 @@
+{
+  "name": "Beyond the Classroom \u2014 Davao IT Tour 2026",
+  "short_name": "Davao IT Tour",
+  "description": "A personal portfolio about a College Educational IT Tour of Davao City in 2026.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#081421",
+  "theme_color": "#081421",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
